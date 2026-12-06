@@ -2031,7 +2031,7 @@
         "5591bba13d376ba9e3fc1c1f87ef21f1b3326324": "26.11.0.0"
       },
       "notesError": "",
-      "lastSyncedAt": "2026-12-05T22:46:21.654Z",
+      "lastSyncedAt": "2026-12-06T22:53:11.293Z",
       "scanInfo": {
         "alFiles": 124,
         "withObjects": 124,
@@ -2522,7 +2522,7 @@
           "filePath": "root/tableextension/tabext99024.HOXT Store.al"
         }
       ],
-      "lastSyncedAt": "2026-12-05T22:46:32.163Z",
+      "lastSyncedAt": "2026-12-06T22:53:23.593Z",
       "apps": [
         {
           "name": "HOXT - Cloud Enhancements",
@@ -2968,7 +2968,7 @@
           "filePath": "root/tableextension/tabext85000.HOXT LSC POS Trans. Line.al"
         }
       ],
-      "lastSyncedAt": "2026-12-05T22:46:33.980Z",
+      "lastSyncedAt": "2026-12-06T22:53:25.742Z",
       "apps": [
         {
           "name": "HOXT - OnPrem Enhancements",
@@ -4782,7 +4782,7 @@
           "filePath": "root/Replication To NAV API/Pag75013.RNAV_UnitofMeasure.al"
         }
       ],
-      "lastSyncedAt": "2026-12-05T22:47:13.197Z",
+      "lastSyncedAt": "2026-12-06T22:54:10.423Z",
       "apps": [
         {
           "name": "HOXT - Custom API",
@@ -5611,7 +5611,7 @@
           "filePath": "root/table/tab99044.HOXT Custom API Owner.al"
         }
       ],
-      "lastSyncedAt": "2026-12-05T22:47:17.585Z",
+      "lastSyncedAt": "2026-12-06T22:54:15.283Z",
       "apps": [
         {
           "name": "HOXT - Developer's Tool",
@@ -5697,7 +5697,7 @@
       ]
     }
   },
-  "lastRunAt": "2026-12-05T22:47:17.585Z",
+  "lastRunAt": "2026-12-06T22:54:15.284Z",
   "lastRunStatus": "success",
   "lastRunError": ""
 }
