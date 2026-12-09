@@ -2105,10 +2105,36 @@
           "status": "active",
           "remarks": "",
           "updatedAt": "2026-10-08T06:06:49.910Z"
+        },
+        "page:99016": {
+          "definition": "HOXT Membership Card By Status",
+          "status": "active",
+          "remarks": "",
+          "updatedAt": "2026-12-09T03:11:13.347Z"
         }
       },
       "releaseNotes": [],
-      "pendingObjects": [],
+      "pendingObjects": [
+        {
+          "id": "sm1tkc8hx0w3",
+          "objectType": "page",
+          "objectId": 99016,
+          "name": "HOXT Membership Card By Status",
+          "sourceTable": "LSC Membership Card",
+          "extends": "",
+          "folderPath": "root",
+          "requireExistingBase": false,
+          "typeFolder": "page",
+          "createFolder": false,
+          "newFolderName": "",
+          "branch": "ESM",
+          "requestedBy": "Gene Manahan",
+          "requestedAt": "2026-12-09T03:11:13.347Z",
+          "status": "pending",
+          "error": "",
+          "filePath": ""
+        }
+      ],
       "version": "26.10.2.1",
       "objects": [
         {
