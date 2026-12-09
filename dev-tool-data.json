@@ -2111,6 +2111,18 @@
           "status": "active",
           "remarks": "",
           "updatedAt": "2026-12-09T03:11:13.347Z"
+        },
+        "page:99017": {
+          "definition": "HOXT Mem.Card By Stat. Subform",
+          "status": "active",
+          "remarks": "",
+          "updatedAt": "2026-12-09T03:12:06.687Z"
+        },
+        "page:99018": {
+          "definition": "HOXT Mem.Card By Stat. Subform",
+          "status": "active",
+          "remarks": "",
+          "updatedAt": "2026-12-09T03:12:25.451Z"
         }
       },
       "releaseNotes": [],
@@ -2130,6 +2142,25 @@
           "branch": "ESM",
           "requestedBy": "Gene Manahan",
           "requestedAt": "2026-12-09T03:11:13.347Z",
+          "status": "pending",
+          "error": "",
+          "filePath": ""
+        },
+        {
+          "id": "dliv71hty61r",
+          "objectType": "page",
+          "objectId": 99017,
+          "name": "HOXT Mem.Card By Stat. Subform",
+          "sourceTable": "LSC Membership Card",
+          "extends": "",
+          "folderPath": "root",
+          "requireExistingBase": false,
+          "typeFolder": "page",
+          "createFolder": false,
+          "newFolderName": "",
+          "branch": "ESM",
+          "requestedBy": "Gene Manahan",
+          "requestedAt": "2026-12-09T03:12:06.687Z",
           "status": "pending",
           "error": "",
           "filePath": ""
