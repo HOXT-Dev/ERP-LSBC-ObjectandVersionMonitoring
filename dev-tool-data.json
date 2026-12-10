@@ -2147,27 +2147,6 @@
           "filePath": "root/page/HOXT Membership Card By Status.Page.al",
           "doneAt": "2026-12-09T03:16:13.630Z",
           "url": "https://github.com/HOXT-Dev/HOXT-Cloud-Enhancements/blob/ESM/root/page/HOXT%20Membership%20Card%20By%20Status.Page.al"
-        },
-        {
-          "id": "dliv71hty61r",
-          "objectType": "page",
-          "objectId": 99017,
-          "name": "HOXT Mem.Card By Stat. Subform",
-          "sourceTable": "LSC Membership Card",
-          "extends": "",
-          "folderPath": "root",
-          "requireExistingBase": false,
-          "typeFolder": "page",
-          "createFolder": false,
-          "newFolderName": "",
-          "branch": "ESM",
-          "requestedBy": "Gene Manahan",
-          "requestedAt": "2026-12-09T03:12:06.687Z",
-          "status": "done",
-          "error": "",
-          "filePath": "root/page/HOXT Mem.Card By Stat. Subform.Page.al",
-          "doneAt": "2026-12-09T03:16:14.901Z",
-          "url": "https://github.com/HOXT-Dev/HOXT-Cloud-Enhancements/blob/ESM/root/page/HOXT%20Mem.Card%20By%20Stat.%20Subform.Page.al"
         }
       ],
       "version": "26.10.2.1",
