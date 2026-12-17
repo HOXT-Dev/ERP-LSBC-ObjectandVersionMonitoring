@@ -3140,6 +3140,20 @@ const AL_TYPE_FILESUFFIX = {
   permissionset:'PermissionSet', permissionsetextension:'PermissionSetExtension',
   interface:'Interface', profile:'Profile', controladdin:'ControlAddIn', pagecustomization:'PageCustomization',
 };
+// File name for a new object: first three letters of the type (+ "ext" for an extension), then the Object ID,
+// a dot, the object name, ".al" — e.g. a table extension 990021 "HOXT Table Test" -> tabext990021.HOXT Table Test.al
+// (Types with no numeric ID, such as interface, simply have nothing between the letters and the dot.)
+// This is only the FILE name. AL_TYPE_FILESUFFIX above is still what recognises an existing type folder.
+const AL_FILE_PREFIX = {
+  table:'tab', tableextension:'tabext', page:'pag', pageextension:'pagext', report:'rep', reportextension:'repext',
+  codeunit:'cod', query:'que', xmlport:'xml', enum:'enu', enumextension:'enuext', permissionset:'per', permissionsetextension:'perext',
+  interface:'int', profile:'pro', controladdin:'con', pagecustomization:'pagcus',
+};
+function alFileName(kw, id, name) {
+  const safe = String(name == null ? '' : name).replace(/[\\\\/:*?"<>|]/g, '').trim();
+  if (!safe) throw new Error('The object name has no characters that can be used in a file name.');
+  return (AL_FILE_PREFIX[kw] || String(kw).slice(0, 3)) + (id == null || id === '' ? '' : id) + '.' + safe + '.al';
+}
 
 // House style confirmed from real examples (Table/Page/Codeunit). Everything
 // else is a minimal, standard, compiling AL skeleton — not house style, since
@@ -3259,9 +3273,7 @@ async function createPendingObjects(key, cfg) {
         }
         folder = p.newFolderName || AL_TYPE_FOLDER[p.objectType] || cap1(p.objectType);
       }
-      const suffix = AL_TYPE_FILESUFFIX[p.objectType] || cap1(p.objectType);
-      const safeName = p.name.replace(/[\\\\/:*?"<>|]/g, '');
-      const path = [base, folder, \`\${safeName}.\${suffix}.al\`].filter(Boolean).join('/');
+      const path = [base, folder, alFileName(p.objectType, p.objectId, p.name)].filter(Boolean).join('/');
       const encPath = path.split('/').map(encodeURIComponent).join('/');
       let exists = null;
       try { exists = await ghApi(cfg.owner, cfg.repo, \`/contents/\${encPath}?ref=\${encodeURIComponent(branch)}\`); } catch (e) { /* 404 = the path is free */ }
@@ -3625,6 +3637,20 @@ const AL_TYPE_FILESUFFIX = {
   permissionset:'PermissionSet', permissionsetextension:'PermissionSetExtension',
   interface:'Interface', profile:'Profile', controladdin:'ControlAddIn', pagecustomization:'PageCustomization',
 };
+// File name for a new object: first three letters of the type (+ "ext" for an extension), then the Object ID,
+// a dot, the object name, ".al" — e.g. a table extension 990021 "HOXT Table Test" -> tabext990021.HOXT Table Test.al
+// (Types with no numeric ID, such as interface, simply have nothing between the letters and the dot.)
+// This is only the FILE name. AL_TYPE_FILESUFFIX above is still what recognises an existing type folder.
+const AL_FILE_PREFIX = {
+  table:'tab', tableextension:'tabext', page:'pag', pageextension:'pagext', report:'rep', reportextension:'repext',
+  codeunit:'cod', query:'que', xmlport:'xml', enum:'enu', enumextension:'enuext', permissionset:'per', permissionsetextension:'perext',
+  interface:'int', profile:'pro', controladdin:'con', pagecustomization:'pagcus',
+};
+function alFileName(kw, id, name) {
+  const safe = String(name == null ? '' : name).replace(/[\\/:*?"<>|]/g, '').trim();
+  if (!safe) throw new Error('The object name has no characters that can be used in a file name.');
+  return (AL_FILE_PREFIX[kw] || String(kw).slice(0, 3)) + (id == null || id === '' ? '' : id) + '.' + safe + '.al';
+}
 // Only Table/Page/Codeunit match your pasted examples exactly; everything
 // else gets a minimal, standard, compiling AL skeleton until you share real
 // examples of those too (same caveat shown in the Add Object form).
@@ -3853,7 +3879,7 @@ function pendingObjectsPanel(sourceKey, cfg){
             <td class="mono">${p.objectId==null?'—':p.objectId}</td>
             <td>${escapeHtml(p.name)}</td>
             <td class="mono">${escapeHtml(p.branch||'—')}</td>
-            <td class="mono" style="font-size:11.5px;color:var(--text-faint);">${escapeHtml(p.filePath||[p.folderPath, p.typeFolder||AL_TYPE_FOLDER[p.objectType], `${p.name}.${AL_TYPE_FILESUFFIX[p.objectType]}.al`].filter(Boolean).join('/'))}</td>
+            <td class="mono" style="font-size:11.5px;color:var(--text-faint);">${escapeHtml(p.filePath||[p.folderPath, p.typeFolder||AL_TYPE_FOLDER[p.objectType], (()=>{ try{ return alFileName(p.objectType, p.objectId, p.name); }catch(e){ return p.name; } })()].filter(Boolean).join('/'))}</td>
             <td>${statusCell(p)}</td>
             <td style="white-space:nowrap;color:var(--text-faint);font-size:12px;">${timeAgo(p.requestedAt)}</td>
             <td>${p.status!=='needs-folder'&&canEdit?`<button class="btn btn-icon btn-sm btn-ghost" data-pendingobj-remove="${sourceKey}:${p.id}" title="${p.status==='done'?'Dismiss':'Remove'}">${icon('trash')}</button>`:''}</td>
@@ -3909,7 +3935,8 @@ function addMonitoredObjectModalHtml(sourceKey, cfg, apps, opts, draft){
           ${AL_OBJECT_KINDS.map(k=>`<option value="${k.kw}" ${k.kw===draft.kw?'selected':''}>${escapeHtml(k.label)}</option>`).join('')}
         </select>
       </div>
-      <div class="form-row"><label>Object Name</label><input type="text" id="amoName" value="${escapeAttr(draft.name)}" placeholder="e.g. Sales Header Monitor"></div>
+      <div class="form-row"><label>Object Name</label><input type="text" id="amoName" value="${escapeAttr(draft.name)}" placeholder="e.g. Sales Header Monitor">
+        <div class="hint" style="font-size:11.5px;margin-top:4px;">File name: <span class="mono" id="amoFileName">${escapeHtml((()=>{ try{ return alFileName(draft.kw, kind.hasId?nextId:null, draft.name||'<name>'); }catch(e){ return '(enter a name)'; } })())}</span></div></div>
       <div id="amoIdRow" class="form-row" style="${kind.hasId?'':'display:none;'}">
         <label>Object ID <span class="hint">(auto, next free in range${range?` ${range.from}–${range.to}`:''})</span></label>
         <input type="text" id="amoId" value="${nextId==null?'':nextId}" disabled>
@@ -4019,6 +4046,12 @@ function bindAddMonitoredObjectModal(sourceKey, cfg, apps, opts){
   });
   const rerender = ()=>{ swapModal(addMonitoredObjectModalHtml(sourceKey, cfg, apps, opts, readDraft())); bindAddMonitoredObjectModal(sourceKey, cfg, apps, opts); };
   const typeSel = document.getElementById('amoType'); if(typeSel) typeSel.addEventListener('change', rerender);
+  const nameInput = document.getElementById('amoName');
+  if(nameInput) nameInput.addEventListener('input', ()=>{
+    const idv = document.getElementById('amoId') ? document.getElementById('amoId').value : '';
+    let t; try{ t = alFileName(document.getElementById('amoType').value, idv===''?null:Number(idv), nameInput.value || '<name>'); }catch(e){ t = '(enter a name)'; }
+    document.getElementById('amoFileName').textContent = t;
+  });
   const folderSel = document.getElementById('amoFolder'); if(folderSel) folderSel.addEventListener('change', rerender); // the folder check depends on it
   const projSel = document.getElementById('amoProjFolder'); if(projSel) projSel.addEventListener('change', rerender);
   document.getElementById('amoSubmitBtn').onclick = ()=>{
@@ -4026,6 +4059,7 @@ function bindAddMonitoredObjectModal(sourceKey, cfg, apps, opts){
     const kind = alObjectKind(d.kw);
     const name = d.name.trim();
     if(!name){ toast('Object Name is required.', 'warning'); return; }
+    try{ alFileName(d.kw, null, name); }catch(e){ toast(e.message, 'warning'); return; }
     if(kind.needsSourceTable && !d.sourceTable.trim()){ toast('Source Table is required for this object type.', 'warning'); return; }
     if(kind.needsExtends && !d.extends.trim()){ toast('Extends is required for this object type.', 'warning'); return; }
     if(!d.branch){ toast('Pick a branch — new objects can\'t be added to main.', 'warning'); return; }
