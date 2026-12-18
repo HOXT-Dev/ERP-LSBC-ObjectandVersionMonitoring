@@ -179,6 +179,20 @@ const AL_TYPE_FILESUFFIX = {
   permissionset:'PermissionSet', permissionsetextension:'PermissionSetExtension',
   interface:'Interface', profile:'Profile', controladdin:'ControlAddIn', pagecustomization:'PageCustomization',
 };
+// File name for a new object: first three letters of the type (+ "ext" for an extension), then the Object ID,
+// a dot, the object name, ".al" — e.g. a table extension 990021 "HOXT Table Test" -> tabext990021.HOXT Table Test.al
+// (Types with no numeric ID, such as interface, simply have nothing between the letters and the dot.)
+// This is only the FILE name. AL_TYPE_FILESUFFIX above is still what recognises an existing type folder.
+const AL_FILE_PREFIX = {
+  table:'tab', tableextension:'tabext', page:'pag', pageextension:'pagext', report:'rep', reportextension:'repext',
+  codeunit:'cod', query:'que', xmlport:'xml', enum:'enu', enumextension:'enuext', permissionset:'per', permissionsetextension:'perext',
+  interface:'int', profile:'pro', controladdin:'con', pagecustomization:'pagcus',
+};
+function alFileName(kw, id, name) {
+  const safe = String(name == null ? '' : name).replace(/[\\/:*?"<>|]/g, '').trim();
+  if (!safe) throw new Error('The object name has no characters that can be used in a file name.');
+  return (AL_FILE_PREFIX[kw] || String(kw).slice(0, 3)) + (id == null || id === '' ? '' : id) + '.' + safe + '.al';
+}
 
 // House style confirmed from real examples (Table/Page/Codeunit). Everything
 // else is a minimal, standard, compiling AL skeleton — not house style, since
@@ -298,9 +312,7 @@ async function createPendingObjects(key, cfg) {
         }
         folder = p.newFolderName || AL_TYPE_FOLDER[p.objectType] || cap1(p.objectType);
       }
-      const suffix = AL_TYPE_FILESUFFIX[p.objectType] || cap1(p.objectType);
-      const safeName = p.name.replace(/[\\/:*?"<>|]/g, '');
-      const path = [base, folder, `${safeName}.${suffix}.al`].filter(Boolean).join('/');
+      const path = [base, folder, alFileName(p.objectType, p.objectId, p.name)].filter(Boolean).join('/');
       const encPath = path.split('/').map(encodeURIComponent).join('/');
       let exists = null;
       try { exists = await ghApi(cfg.owner, cfg.repo, `/contents/${encPath}?ref=${encodeURIComponent(branch)}`); } catch (e) { /* 404 = the path is free */ }
