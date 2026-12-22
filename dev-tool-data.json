@@ -2031,7 +2031,7 @@
         "5591bba13d376ba9e3fc1c1f87ef21f1b3326324": "26.11.0.0"
       },
       "notesError": "",
-      "lastSyncedAt": "2026-12-21T23:12:46.441Z",
+      "lastSyncedAt": "2026-12-22T21:38:49.432Z",
       "scanInfo": {
         "alFiles": 124,
         "withObjects": 124,
@@ -2126,37 +2126,15 @@
         }
       },
       "releaseNotes": [],
-      "pendingObjects": [
-        {
-          "id": "sm1tkc8hx0w3",
-          "objectType": "page",
-          "objectId": 99016,
-          "name": "HOXT Membership Card By Status",
-          "sourceTable": "LSC Membership Card",
-          "extends": "",
-          "folderPath": "root",
-          "requireExistingBase": false,
-          "typeFolder": "page",
-          "createFolder": false,
-          "newFolderName": "",
-          "branch": "ESM",
-          "requestedBy": "Gene Manahan",
-          "requestedAt": "2026-12-09T03:11:13.347Z",
-          "status": "done",
-          "error": "",
-          "filePath": "root/page/HOXT Membership Card By Status.Page.al",
-          "doneAt": "2026-12-09T03:16:13.630Z",
-          "url": "https://github.com/HOXT-Dev/HOXT-Cloud-Enhancements/blob/ESM/root/page/HOXT%20Membership%20Card%20By%20Status.Page.al"
-        }
-      ],
-      "version": "26.10.2.1",
+      "pendingObjects": [],
+      "version": "26.12.0.0",
       "objects": [
         {
           "objectType": "codeunit",
           "objectId": 81000,
           "description": "HOXT Field Transfers Mgt. HO",
           "appName": "HOXT - Cloud Enhancements",
-          "appVersion": "26.10.2.1",
+          "appVersion": "26.12.0.0",
           "appDir": "",
           "fileDir": "root/codeunit",
           "filePath": "root/codeunit/cod81000.HOXT FieldTransfersMgtHO.al"
@@ -2166,7 +2144,7 @@
           "objectId": 99000,
           "description": "HOXT Company List",
           "appName": "HOXT - Cloud Enhancements",
-          "appVersion": "26.10.2.1",
+          "appVersion": "26.12.0.0",
           "appDir": "",
           "fileDir": "root/enum",
           "filePath": "root/enum/enu99000.HOXT Company List.al"
@@ -2176,7 +2154,7 @@
           "objectId": 99008,
           "description": "HOXT-PRR DM Items",
           "appName": "HOXT - Cloud Enhancements",
-          "appVersion": "26.10.2.1",
+          "appVersion": "26.12.0.0",
           "appDir": "",
           "fileDir": "root/page",
           "filePath": "root/page/pag99008.HOXT-PRR DM Items.al"
@@ -2186,17 +2164,27 @@
           "objectId": 99009,
           "description": "HOXT Member Blocked Status",
           "appName": "HOXT - Cloud Enhancements",
-          "appVersion": "26.10.2.1",
+          "appVersion": "26.12.0.0",
           "appDir": "",
           "fileDir": "root/page",
           "filePath": "root/page/pag99009.HOXT MemBlockedStatus.al"
+        },
+        {
+          "objectType": "page",
+          "objectId": 99016,
+          "description": "HOXT Membership Card By Status",
+          "appName": "HOXT - Cloud Enhancements",
+          "appVersion": "26.12.0.0",
+          "appDir": "",
+          "fileDir": "root/page",
+          "filePath": "root/page/pag99016.HOXT Membership Card By Status.Page.al"
         },
         {
           "objectType": "pageextension",
           "objectId": 81000,
           "description": "HOXT General Ledger Entries",
           "appName": "HOXT - Cloud Enhancements",
-          "appVersion": "26.10.2.1",
+          "appVersion": "26.12.0.0",
           "appDir": "",
           "fileDir": "root/pageextension",
           "filePath": "root/pageextension/pagext81000.HOXT General Ledger Entries.al"
@@ -2206,7 +2194,7 @@
           "objectId": 81002,
           "description": "HOXT Purchase Order List",
           "appName": "HOXT - Cloud Enhancements",
-          "appVersion": "26.10.2.1",
+          "appVersion": "26.12.0.0",
           "appDir": "",
           "fileDir": "root/pageextension",
           "filePath": "root/pageextension/pagext81000.HOXT Purchase Order List.al"
@@ -2216,7 +2204,7 @@
           "objectId": 81001,
           "description": "HOXT Purchase Order",
           "appName": "HOXT - Cloud Enhancements",
-          "appVersion": "26.10.2.1",
+          "appVersion": "26.12.0.0",
           "appDir": "",
           "fileDir": "root/pageextension",
           "filePath": "root/pageextension/pagext81001.HOXT Purchase Order.al"
@@ -2226,7 +2214,7 @@
           "objectId": 99003,
           "description": "HOXT LSC Purchase Contract",
           "appName": "HOXT - Cloud Enhancements",
-          "appVersion": "26.10.2.1",
+          "appVersion": "26.12.0.0",
           "appDir": "",
           "fileDir": "root/pageextension",
           "filePath": "root/pageextension/pagext99003.HOXT LSC Purchase Contract.al"
@@ -2236,7 +2224,7 @@
           "objectId": 99004,
           "description": "HOXT Whse. Receipt Subform",
           "appName": "HOXT - Cloud Enhancements",
-          "appVersion": "26.10.2.1",
+          "appVersion": "26.12.0.0",
           "appDir": "",
           "fileDir": "root/pageextension",
           "filePath": "root/pageextension/pagext99004.HOXT Whse. Receipt Subform.al"
@@ -2246,7 +2234,7 @@
           "objectId": 99012,
           "description": "HOXT Retail Item List",
           "appName": "HOXT - Cloud Enhancements",
-          "appVersion": "26.10.2.1",
+          "appVersion": "26.12.0.0",
           "appDir": "",
           "fileDir": "root/pageextension",
           "filePath": "root/pageextension/pagext99012.HOXT Retail Item List.al"
@@ -2256,7 +2244,7 @@
           "objectId": 99013,
           "description": "HOXT Item List",
           "appName": "HOXT - Cloud Enhancements",
-          "appVersion": "26.10.2.1",
+          "appVersion": "26.12.0.0",
           "appDir": "",
           "fileDir": "root/pageextension",
           "filePath": "root/pageextension/pagext99013.HOXT Item List.al"
@@ -2266,7 +2254,7 @@
           "objectId": 99014,
           "description": "HOXT LSC Retail Item",
           "appName": "HOXT - Cloud Enhancements",
-          "appVersion": "26.10.2.1",
+          "appVersion": "26.12.0.0",
           "appDir": "",
           "fileDir": "root/pageextension",
           "filePath": "root/pageextension/pagext99014.HOXT LSC Retail Item.al"
@@ -2276,7 +2264,7 @@
           "objectId": 99015,
           "description": "HOXT Item Card",
           "appName": "HOXT - Cloud Enhancements",
-          "appVersion": "26.10.2.1",
+          "appVersion": "26.12.0.0",
           "appDir": "",
           "fileDir": "root/pageextension",
           "filePath": "root/pageextension/pagext99015.HOXT Item Card.al"
@@ -2286,7 +2274,7 @@
           "objectId": 99016,
           "description": "HOXT Purchase Order Archives",
           "appName": "HOXT - Cloud Enhancements",
-          "appVersion": "26.10.2.1",
+          "appVersion": "26.12.0.0",
           "appDir": "",
           "fileDir": "root/pageextension",
           "filePath": "root/pageextension/pagext99016.HOXT Purchase Order Archives.al"
@@ -2296,7 +2284,7 @@
           "objectId": 99017,
           "description": "HOXT Revaluation Journal",
           "appName": "HOXT - Cloud Enhancements",
-          "appVersion": "26.10.2.1",
+          "appVersion": "26.12.0.0",
           "appDir": "",
           "fileDir": "root/pageextension",
           "filePath": "root/pageextension/pagext99017.HOXT Revaluation Journal.al"
@@ -2306,7 +2294,7 @@
           "objectId": 99019,
           "description": "HOXT Posted Purch. Inv. Lines",
           "appName": "HOXT - Cloud Enhancements",
-          "appVersion": "26.10.2.1",
+          "appVersion": "26.12.0.0",
           "appDir": "",
           "fileDir": "root/pageextension",
           "filePath": "root/pageextension/pagext99019.HOXT Posted Purchase Invoice Lines.al"
@@ -2316,7 +2304,7 @@
           "objectId": 99020,
           "description": "HOXT VAT Entries",
           "appName": "HOXT - Cloud Enhancements",
-          "appVersion": "26.10.2.1",
+          "appVersion": "26.12.0.0",
           "appDir": "",
           "fileDir": "root/pageextension",
           "filePath": "root/pageextension/pagext99020.HOXT VAT Entries.al"
@@ -2326,7 +2314,7 @@
           "objectId": 99022,
           "description": "HOXT Retail Sales Order",
           "appName": "HOXT - Cloud Enhancements",
-          "appVersion": "26.10.2.1",
+          "appVersion": "26.12.0.0",
           "appDir": "",
           "fileDir": "root/pageextension",
           "filePath": "root/pageextension/pagext99022.HOXT LSC Retail Sales Order.al"
@@ -2336,7 +2324,7 @@
           "objectId": 99023,
           "description": "HOXT PAS634 PRR DM List",
           "appName": "HOXT - Cloud Enhancements",
-          "appVersion": "26.10.2.1",
+          "appVersion": "26.12.0.0",
           "appDir": "",
           "fileDir": "root/pageextension",
           "filePath": "root/pageextension/pagext99023.HOXT PAS634 PRR DM List.al"
@@ -2346,7 +2334,7 @@
           "objectId": 99024,
           "description": "HOXT LSC Store Inventory Jnl",
           "appName": "HOXT - Cloud Enhancements",
-          "appVersion": "26.10.2.1",
+          "appVersion": "26.12.0.0",
           "appDir": "",
           "fileDir": "root/pageextension",
           "filePath": "root/pageextension/pagext99024.HOXT LSC Store Inventory Journal.al"
@@ -2356,7 +2344,7 @@
           "objectId": 99026,
           "description": "HOXT LSC Item/Spec. Grp. Links",
           "appName": "HOXT - Cloud Enhancements",
-          "appVersion": "26.10.2.1",
+          "appVersion": "26.12.0.0",
           "appDir": "",
           "fileDir": "root/pageextension",
           "filePath": "root/pageextension/pagext99026.HOXT LSC ItemSpecial Group Links.al"
@@ -2366,7 +2354,7 @@
           "objectId": 99027,
           "description": "HOXT Retail Sales Order List",
           "appName": "HOXT - Cloud Enhancements",
-          "appVersion": "26.10.2.1",
+          "appVersion": "26.12.0.0",
           "appDir": "",
           "fileDir": "root/pageextension",
           "filePath": "root/pageextension/pagext99027.HOXT LSC Retail Sales Order List.al"
@@ -2376,7 +2364,7 @@
           "objectId": 99028,
           "description": "HOXT-LSCRetailItemList260804",
           "appName": "HOXT - Cloud Enhancements",
-          "appVersion": "26.10.2.1",
+          "appVersion": "26.12.0.0",
           "appDir": "",
           "fileDir": "root/pageextension",
           "filePath": "root/pageextension/pagext99028.HOXT-LSCRetailItemList260804.al"
@@ -2386,7 +2374,7 @@
           "objectId": 99029,
           "description": "HOXT LSC POS Terminal Card",
           "appName": "HOXT - Cloud Enhancements",
-          "appVersion": "26.10.2.1",
+          "appVersion": "26.12.0.0",
           "appDir": "",
           "fileDir": "root/pageextension",
           "filePath": "root/pageextension/pagext99029.HOXT LSC POS Terminal Card.al"
@@ -2396,7 +2384,7 @@
           "objectId": 99030,
           "description": "HOXT LSC STAFF Staff Card",
           "appName": "HOXT - Cloud Enhancements",
-          "appVersion": "26.10.2.1",
+          "appVersion": "26.12.0.0",
           "appDir": "",
           "fileDir": "root/pageextension",
           "filePath": "root/pageextension/pagext99030.HOXT LSC STAFF Staff Card.al"
@@ -2406,7 +2394,7 @@
           "objectId": 99031,
           "description": "HOXT Transfer Order Subform",
           "appName": "HOXT - Cloud Enhancements",
-          "appVersion": "26.10.2.1",
+          "appVersion": "26.12.0.0",
           "appDir": "",
           "fileDir": "root/pageextension",
           "filePath": "root/pageextension/pagext99031.HOXT Transfer Order Subform.al"
@@ -2416,7 +2404,7 @@
           "objectId": 99087,
           "description": "HOXT LSC Store Card",
           "appName": "HOXT - Cloud Enhancements",
-          "appVersion": "26.10.2.1",
+          "appVersion": "26.12.0.0",
           "appDir": "",
           "fileDir": "root/pageextension",
           "filePath": "root/pageextension/pagext99087.HOXT LSC Store Card.al"
@@ -2426,7 +2414,7 @@
           "objectId": 99088,
           "description": "HOXT Purchase Quote Subform",
           "appName": "HOXT - Cloud Enhancements",
-          "appVersion": "26.10.2.1",
+          "appVersion": "26.12.0.0",
           "appDir": "",
           "fileDir": "root/pageextension",
           "filePath": "root/pageextension/pagext99088.HOXT Purchase Quote Subform.al"
@@ -2436,7 +2424,7 @@
           "objectId": 99089,
           "description": "HOXT LSC Member Accounts",
           "appName": "HOXT - Cloud Enhancements",
-          "appVersion": "26.10.2.1",
+          "appVersion": "26.12.0.0",
           "appDir": "",
           "fileDir": "root/pageextension",
           "filePath": "root/pageextension/pagext99089.HOXT LSC Member Accounts.al"
@@ -2446,7 +2434,7 @@
           "objectId": 99007,
           "description": "HOXT Member Blocking",
           "appName": "HOXT - Cloud Enhancements",
-          "appVersion": "26.10.2.1",
+          "appVersion": "26.12.0.0",
           "appDir": "",
           "fileDir": "root/permissionset",
           "filePath": "root/permissionset/pagext99007.HOXT MemberBlock.al"
@@ -2456,7 +2444,7 @@
           "objectId": 99022,
           "description": "HOXT RSO Christmas Tradeshow",
           "appName": "HOXT - Cloud Enhancements",
-          "appVersion": "26.10.2.1",
+          "appVersion": "26.12.0.0",
           "appDir": "",
           "fileDir": "root/reports",
           "filePath": "root/reports/rep99022.HOXT RSOOrderConfirmation.al"
@@ -2466,7 +2454,7 @@
           "objectId": 99006,
           "description": "HOXT Member Blocked Status",
           "appName": "HOXT - Cloud Enhancements",
-          "appVersion": "26.10.2.1",
+          "appVersion": "26.12.0.0",
           "appDir": "",
           "fileDir": "root/table",
           "filePath": "root/table/tab99006.HOXT MemBlockedStatus.al"
@@ -2476,7 +2464,7 @@
           "objectId": 81000,
           "description": "HOXT Purchase Header",
           "appName": "HOXT - Cloud Enhancements",
-          "appVersion": "26.10.2.1",
+          "appVersion": "26.12.0.0",
           "appDir": "",
           "fileDir": "root/tableextension",
           "filePath": "root/tableextension/tabext81000.HOXT Purchase Header.al"
@@ -2486,7 +2474,7 @@
           "objectId": 99006,
           "description": "HOXT LSC POS Terminal",
           "appName": "HOXT - Cloud Enhancements",
-          "appVersion": "26.10.2.1",
+          "appVersion": "26.12.0.0",
           "appDir": "",
           "fileDir": "root/tableextension",
           "filePath": "root/tableextension/tabext99006.HOXT LSC POS Terminal.al"
@@ -2496,7 +2484,7 @@
           "objectId": 99007,
           "description": "HOXT LSC Staff",
           "appName": "HOXT - Cloud Enhancements",
-          "appVersion": "26.10.2.1",
+          "appVersion": "26.12.0.0",
           "appDir": "",
           "fileDir": "root/tableextension",
           "filePath": "root/tableextension/tabext99007.HOXT LSC Staff.al"
@@ -2506,7 +2494,7 @@
           "objectId": 99008,
           "description": "HOXT Transfer Header",
           "appName": "HOXT - Cloud Enhancements",
-          "appVersion": "26.10.2.1",
+          "appVersion": "26.12.0.0",
           "appDir": "",
           "fileDir": "root/tableextension",
           "filePath": "root/tableextension/tabext99008.HOXT Transfer Header.al"
@@ -2516,7 +2504,7 @@
           "objectId": 99009,
           "description": "HOXT LSC Item/Spec. Grp. Link",
           "appName": "HOXT - Cloud Enhancements",
-          "appVersion": "26.10.2.1",
+          "appVersion": "26.12.0.0",
           "appDir": "",
           "fileDir": "root/tableextension",
           "filePath": "root/tableextension/tabext99009.HOXT LSC ItemSpecial Group Links .al"
@@ -2526,7 +2514,7 @@
           "objectId": 99010,
           "description": "HOXT Transfer Shipment Header",
           "appName": "HOXT - Cloud Enhancements",
-          "appVersion": "26.10.2.1",
+          "appVersion": "26.12.0.0",
           "appDir": "",
           "fileDir": "root/tableextension",
           "filePath": "root/tableextension/tabext99010.HOXT Transfer Shipment Header.al"
@@ -2536,7 +2524,7 @@
           "objectId": 99011,
           "description": "HOXT Transfer Receipt Header",
           "appName": "HOXT - Cloud Enhancements",
-          "appVersion": "26.10.2.1",
+          "appVersion": "26.12.0.0",
           "appDir": "",
           "fileDir": "root/tableextension",
           "filePath": "root/tableextension/tabext99011.HOXT Transfer Receipt Header.al"
@@ -2546,7 +2534,7 @@
           "objectId": 99023,
           "description": "HOXT Sales Header",
           "appName": "HOXT - Cloud Enhancements",
-          "appVersion": "26.10.2.1",
+          "appVersion": "26.12.0.0",
           "appDir": "",
           "fileDir": "root/tableextension",
           "filePath": "root/tableextension/tabext99023.HOXT Sales Header.al"
@@ -2556,21 +2544,43 @@
           "objectId": 99024,
           "description": "HOXT LSC Store",
           "appName": "HOXT - Cloud Enhancements",
-          "appVersion": "26.10.2.1",
+          "appVersion": "26.12.0.0",
           "appDir": "",
           "fileDir": "root/tableextension",
           "filePath": "root/tableextension/tabext99024.HOXT Store.al"
         }
       ],
-      "lastSyncedAt": "2026-12-21T23:13:00.282Z",
+      "lastSyncedAt": "2026-12-22T21:39:02.582Z",
       "apps": [
         {
           "name": "HOXT - Cloud Enhancements",
-          "version": "26.10.2.1",
+          "version": "26.12.0.0",
           "path": ""
         }
       ],
       "autoNotes": [
+        {
+          "id": "59f310c9c53a30f201b5d0a7d3a0f26e0817b671",
+          "version": "26.12.0.0",
+          "appName": "HOXT - Cloud Enhancements",
+          "date": "2026-12-09T02:55:55Z",
+          "commits": [
+            {
+              "sha": "59f310c9c53a30f201b5d0a7d3a0f26e0817b671",
+              "summary": "Update",
+              "details": "",
+              "author": "Gene Manahan",
+              "date": "2026-12-09T02:55:55Z"
+            },
+            {
+              "sha": "88e089995b6ee4aeb8eed6975b645f90304511d3",
+              "summary": "Mnt",
+              "details": "",
+              "author": "mntinchay",
+              "date": "2026-10-19T07:26:21Z"
+            }
+          ]
+        },
         {
           "id": "c1cf893e48f3c2d038f2bbb44438008071ed2c94",
           "version": "26.10.2.1",
@@ -2870,12 +2880,13 @@
         "1ca542a75adde1c2581b75f796de266f3332ff5e": "26.10.0.0",
         "9840e9043f5ac985e81c4159ad5124b9a8c8c1dd": "26.10.0.1",
         "7477dc0b3a1fd2345fa4bf64bc6faf8db12dbfe2": "26.10.0.2",
-        "c1cf893e48f3c2d038f2bbb44438008071ed2c94": "26.10.2.1"
+        "c1cf893e48f3c2d038f2bbb44438008071ed2c94": "26.10.2.1",
+        "59f310c9c53a30f201b5d0a7d3a0f26e0817b671": "26.12.0.0"
       },
       "notesError": "",
       "scanInfo": {
-        "alFiles": 41,
-        "withObjects": 41,
+        "alFiles": 42,
+        "withObjects": 42,
         "unparsed": [],
         "unparsedTotal": 0,
         "dupes": [],
@@ -3062,7 +3073,7 @@
           "filePath": "root/tableextension/tabext85000.HOXT LSC POS Trans. Line.al"
         }
       ],
-      "lastSyncedAt": "2026-12-21T23:13:02.649Z",
+      "lastSyncedAt": "2026-12-22T21:39:04.791Z",
       "apps": [
         {
           "name": "HOXT - OnPrem Enhancements",
@@ -4876,7 +4887,7 @@
           "filePath": "root/Replication To NAV API/Pag75013.RNAV_UnitofMeasure.al"
         }
       ],
-      "lastSyncedAt": "2026-12-21T23:13:51.072Z",
+      "lastSyncedAt": "2026-12-22T21:39:56.462Z",
       "apps": [
         {
           "name": "HOXT - Custom API",
@@ -5705,7 +5716,7 @@
           "filePath": "root/table/tab99044.HOXT Custom API Owner.al"
         }
       ],
-      "lastSyncedAt": "2026-12-21T23:13:56.124Z",
+      "lastSyncedAt": "2026-12-22T21:40:02.109Z",
       "apps": [
         {
           "name": "HOXT - Developer's Tool",
@@ -5791,7 +5802,7 @@
       ]
     }
   },
-  "lastRunAt": "2026-12-21T23:13:56.124Z",
+  "lastRunAt": "2026-12-22T21:40:02.109Z",
   "lastRunStatus": "success",
   "lastRunError": ""
 }
